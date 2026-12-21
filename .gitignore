@@ -1,0 +1,8 @@
+# MATLAB
+*.asv
+*.autosave
+*.slxc
+*.mex*
+
+# Python
+*.py[cod]
